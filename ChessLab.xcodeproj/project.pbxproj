@@ -1,0 +1,444 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C1F7C7A02BD7EDB3005A9BD3 /* uiDraw.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C76C2BD7EDB2005A9BD3 /* uiDraw.cpp */; };
+		C1F7C7A12BD7EDB3005A9BD3 /* position.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C76D2BD7EDB2005A9BD3 /* position.cpp */; };
+		C1F7C7A22BD7EDB3005A9BD3 /* pieceRook.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C7712BD7EDB2005A9BD3 /* pieceRook.cpp */; };
+		C1F7C7A32BD7EDB3005A9BD3 /* test.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C7732BD7EDB2005A9BD3 /* test.cpp */; };
+		C1F7C7A42BD7EDB3005A9BD3 /* pieceQueen.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C7742BD7EDB2005A9BD3 /* pieceQueen.cpp */; };
+		C1F7C7A52BD7EDB3005A9BD3 /* chess.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C7752BD7EDB2005A9BD3 /* chess.cpp */; };
+		C1F7C7A62BD7EDB3005A9BD3 /* testPawn.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C7762BD7EDB2005A9BD3 /* testPawn.cpp */; };
+		C1F7C7A72BD7EDB3005A9BD3 /* testExecute.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C77D2BD7EDB2005A9BD3 /* testExecute.cpp */; };
+		C1F7C7A82BD7EDB3005A9BD3 /* testMove.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C77E2BD7EDB2005A9BD3 /* testMove.cpp */; };
+		C1F7C7A92BD7EDB3005A9BD3 /* testKing.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C77F2BD7EDB2005A9BD3 /* testKing.cpp */; };
+		C1F7C7AA2BD7EDB3005A9BD3 /* testQueen.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C7812BD7EDB2005A9BD3 /* testQueen.cpp */; };
+		C1F7C7AB2BD7EDB3005A9BD3 /* testRook.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C7822BD7EDB2005A9BD3 /* testRook.cpp */; };
+		C1F7C7AC2BD7EDB3005A9BD3 /* testPosition.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C7832BD7EDB2005A9BD3 /* testPosition.cpp */; };
+		C1F7C7AD2BD7EDB3005A9BD3 /* move.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C7842BD7EDB2005A9BD3 /* move.cpp */; };
+		C1F7C7AE2BD7EDB3005A9BD3 /* pieceKnight.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C7882BD7EDB2005A9BD3 /* pieceKnight.cpp */; };
+		C1F7C7AF2BD7EDB3005A9BD3 /* piecePawn.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C78A2BD7EDB2005A9BD3 /* piecePawn.cpp */; };
+		C1F7C7B02BD7EDB3005A9BD3 /* board.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C78D2BD7EDB3005A9BD3 /* board.cpp */; };
+		C1F7C7B12BD7EDB3005A9BD3 /* uiInteract.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C78F2BD7EDB3005A9BD3 /* uiInteract.cpp */; };
+		C1F7C7B22BD7EDB3005A9BD3 /* piece.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C7902BD7EDB3005A9BD3 /* piece.cpp */; };
+		C1F7C7B32BD7EDB3005A9BD3 /* testBishop.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C7912BD7EDB3005A9BD3 /* testBishop.cpp */; };
+		C1F7C7B42BD7EDB3005A9BD3 /* pieceKing.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C7942BD7EDB3005A9BD3 /* pieceKing.cpp */; };
+		C1F7C7B52BD7EDB3005A9BD3 /* pieceBishop.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C7952BD7EDB3005A9BD3 /* pieceBishop.cpp */; };
+		C1F7C7B62BD7EDB3005A9BD3 /* testKnight.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C7972BD7EDB3005A9BD3 /* testKnight.cpp */; };
+		C1F7C7B72BD7EDB3005A9BD3 /* testBoard.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C79B2BD7EDB3005A9BD3 /* testBoard.cpp */; };
+		C1F7C7B82BD7EDB3005A9BD3 /* testPiece.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C1F7C79E2BD7EDB3005A9BD3 /* testPiece.cpp */; };
+		C1F7C7BC2BD7EDC8005A9BD3 /* GLUT.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C1F7C7BA2BD7EDC8005A9BD3 /* GLUT.framework */; };
+		C1F7C7BD2BD7EDC8005A9BD3 /* OpenGL.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C1F7C7BB2BD7EDC8005A9BD3 /* OpenGL.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C1F7C75F2BD7ED67005A9BD3 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		C1F7C7612BD7ED67005A9BD3 /* Lab06 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = Lab06; sourceTree = BUILT_PRODUCTS_DIR; };
+		C1F7C76B2BD7EDB2005A9BD3 /* testSpace.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = testSpace.h; sourceTree = "<group>"; };
+		C1F7C76C2BD7EDB2005A9BD3 /* uiDraw.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = uiDraw.cpp; sourceTree = "<group>"; };
+		C1F7C76D2BD7EDB2005A9BD3 /* position.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = position.cpp; sourceTree = "<group>"; };
+		C1F7C76E2BD7EDB2005A9BD3 /* testBoard.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = testBoard.h; sourceTree = "<group>"; };
+		C1F7C76F2BD7EDB2005A9BD3 /* piece.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = piece.h; sourceTree = "<group>"; };
+		C1F7C7702BD7EDB2005A9BD3 /* testMove.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = testMove.h; sourceTree = "<group>"; };
+		C1F7C7712BD7EDB2005A9BD3 /* pieceRook.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = pieceRook.cpp; sourceTree = "<group>"; };
+		C1F7C7722BD7EDB2005A9BD3 /* testPawn.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = testPawn.h; sourceTree = "<group>"; };
+		C1F7C7732BD7EDB2005A9BD3 /* test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = test.cpp; sourceTree = "<group>"; };
+		C1F7C7742BD7EDB2005A9BD3 /* pieceQueen.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = pieceQueen.cpp; sourceTree = "<group>"; };
+		C1F7C7752BD7EDB2005A9BD3 /* chess.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = chess.cpp; sourceTree = "<group>"; };
+		C1F7C7762BD7EDB2005A9BD3 /* testPawn.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = testPawn.cpp; sourceTree = "<group>"; };
+		C1F7C7772BD7EDB2005A9BD3 /* testPosition.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = testPosition.h; sourceTree = "<group>"; };
+		C1F7C7782BD7EDB2005A9BD3 /* pieceBishop.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = pieceBishop.h; sourceTree = "<group>"; };
+		C1F7C7792BD7EDB2005A9BD3 /* testKing.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = testKing.h; sourceTree = "<group>"; };
+		C1F7C77A2BD7EDB2005A9BD3 /* pieceQueen.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = pieceQueen.h; sourceTree = "<group>"; };
+		C1F7C77B2BD7EDB2005A9BD3 /* uiInteract.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = uiInteract.h; sourceTree = "<group>"; };
+		C1F7C77C2BD7EDB2005A9BD3 /* pieceType.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = pieceType.h; sourceTree = "<group>"; };
+		C1F7C77D2BD7EDB2005A9BD3 /* testExecute.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = testExecute.cpp; sourceTree = "<group>"; };
+		C1F7C77E2BD7EDB2005A9BD3 /* testMove.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = testMove.cpp; sourceTree = "<group>"; };
+		C1F7C77F2BD7EDB2005A9BD3 /* testKing.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = testKing.cpp; sourceTree = "<group>"; };
+		C1F7C7802BD7EDB2005A9BD3 /* position.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = position.h; sourceTree = "<group>"; };
+		C1F7C7812BD7EDB2005A9BD3 /* testQueen.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = testQueen.cpp; sourceTree = "<group>"; };
+		C1F7C7822BD7EDB2005A9BD3 /* testRook.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = testRook.cpp; sourceTree = "<group>"; };
+		C1F7C7832BD7EDB2005A9BD3 /* testPosition.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = testPosition.cpp; sourceTree = "<group>"; };
+		C1F7C7842BD7EDB2005A9BD3 /* move.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = move.cpp; sourceTree = "<group>"; };
+		C1F7C7852BD7EDB2005A9BD3 /* testRook.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = testRook.h; sourceTree = "<group>"; };
+		C1F7C7862BD7EDB2005A9BD3 /* testExecute.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = testExecute.h; sourceTree = "<group>"; };
+		C1F7C7872BD7EDB2005A9BD3 /* pieceKing.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = pieceKing.h; sourceTree = "<group>"; };
+		C1F7C7882BD7EDB2005A9BD3 /* pieceKnight.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = pieceKnight.cpp; sourceTree = "<group>"; };
+		C1F7C7892BD7EDB2005A9BD3 /* test.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = test.h; sourceTree = "<group>"; };
+		C1F7C78A2BD7EDB2005A9BD3 /* piecePawn.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = piecePawn.cpp; sourceTree = "<group>"; };
+		C1F7C78B2BD7EDB3005A9BD3 /* testBishop.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = testBishop.h; sourceTree = "<group>"; };
+		C1F7C78C2BD7EDB3005A9BD3 /* pieceSpace.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = pieceSpace.h; sourceTree = "<group>"; };
+		C1F7C78D2BD7EDB3005A9BD3 /* board.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = board.cpp; sourceTree = "<group>"; };
+		C1F7C78E2BD7EDB3005A9BD3 /* board.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = board.h; sourceTree = "<group>"; };
+		C1F7C78F2BD7EDB3005A9BD3 /* uiInteract.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = uiInteract.cpp; sourceTree = "<group>"; };
+		C1F7C7902BD7EDB3005A9BD3 /* piece.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = piece.cpp; sourceTree = "<group>"; };
+		C1F7C7912BD7EDB3005A9BD3 /* testBishop.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = testBishop.cpp; sourceTree = "<group>"; };
+		C1F7C7922BD7EDB3005A9BD3 /* testQueen.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = testQueen.h; sourceTree = "<group>"; };
+		C1F7C7932BD7EDB3005A9BD3 /* piecePawn.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = piecePawn.h; sourceTree = "<group>"; };
+		C1F7C7942BD7EDB3005A9BD3 /* pieceKing.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = pieceKing.cpp; sourceTree = "<group>"; };
+		C1F7C7952BD7EDB3005A9BD3 /* pieceBishop.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = pieceBishop.cpp; sourceTree = "<group>"; };
+		C1F7C7962BD7EDB3005A9BD3 /* pieceKnight.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = pieceKnight.h; sourceTree = "<group>"; };
+		C1F7C7972BD7EDB3005A9BD3 /* testKnight.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = testKnight.cpp; sourceTree = "<group>"; };
+		C1F7C7982BD7EDB3005A9BD3 /* move.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = move.h; sourceTree = "<group>"; };
+		C1F7C7992BD7EDB3005A9BD3 /* testPiece.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = testPiece.h; sourceTree = "<group>"; };
+		C1F7C79A2BD7EDB3005A9BD3 /* pieceRook.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = pieceRook.h; sourceTree = "<group>"; };
+		C1F7C79B2BD7EDB3005A9BD3 /* testBoard.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = testBoard.cpp; sourceTree = "<group>"; };
+		C1F7C79C2BD7EDB3005A9BD3 /* uiDraw.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = uiDraw.h; sourceTree = "<group>"; };
+		C1F7C79D2BD7EDB3005A9BD3 /* unitTest.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = unitTest.h; sourceTree = "<group>"; };
+		C1F7C79E2BD7EDB3005A9BD3 /* testPiece.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = testPiece.cpp; sourceTree = "<group>"; };
+		C1F7C79F2BD7EDB3005A9BD3 /* testKnight.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = testKnight.h; sourceTree = "<group>"; };
+		C1F7C7BA2BD7EDC8005A9BD3 /* GLUT.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GLUT.framework; path = System/Library/Frameworks/GLUT.framework; sourceTree = SDKROOT; };
+		C1F7C7BB2BD7EDC8005A9BD3 /* OpenGL.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGL.framework; path = System/Library/Frameworks/OpenGL.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C1F7C75E2BD7ED67005A9BD3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C1F7C7BC2BD7EDC8005A9BD3 /* GLUT.framework in Frameworks */,
+				C1F7C7BD2BD7EDC8005A9BD3 /* OpenGL.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C1F7C7582BD7ED67005A9BD3 = {
+			isa = PBXGroup;
+			children = (
+				C1F7C78D2BD7EDB3005A9BD3 /* board.cpp */,
+				C1F7C78E2BD7EDB3005A9BD3 /* board.h */,
+				C1F7C7752BD7EDB2005A9BD3 /* chess.cpp */,
+				C1F7C7842BD7EDB2005A9BD3 /* move.cpp */,
+				C1F7C7982BD7EDB3005A9BD3 /* move.h */,
+				C1F7C7902BD7EDB3005A9BD3 /* piece.cpp */,
+				C1F7C76F2BD7EDB2005A9BD3 /* piece.h */,
+				C1F7C7952BD7EDB3005A9BD3 /* pieceBishop.cpp */,
+				C1F7C7782BD7EDB2005A9BD3 /* pieceBishop.h */,
+				C1F7C7942BD7EDB3005A9BD3 /* pieceKing.cpp */,
+				C1F7C7872BD7EDB2005A9BD3 /* pieceKing.h */,
+				C1F7C7882BD7EDB2005A9BD3 /* pieceKnight.cpp */,
+				C1F7C7962BD7EDB3005A9BD3 /* pieceKnight.h */,
+				C1F7C78A2BD7EDB2005A9BD3 /* piecePawn.cpp */,
+				C1F7C7932BD7EDB3005A9BD3 /* piecePawn.h */,
+				C1F7C7742BD7EDB2005A9BD3 /* pieceQueen.cpp */,
+				C1F7C77A2BD7EDB2005A9BD3 /* pieceQueen.h */,
+				C1F7C7712BD7EDB2005A9BD3 /* pieceRook.cpp */,
+				C1F7C79A2BD7EDB3005A9BD3 /* pieceRook.h */,
+				C1F7C78C2BD7EDB3005A9BD3 /* pieceSpace.h */,
+				C1F7C77C2BD7EDB2005A9BD3 /* pieceType.h */,
+				C1F7C76D2BD7EDB2005A9BD3 /* position.cpp */,
+				C1F7C7802BD7EDB2005A9BD3 /* position.h */,
+				C1F7C7732BD7EDB2005A9BD3 /* test.cpp */,
+				C1F7C7892BD7EDB2005A9BD3 /* test.h */,
+				C1F7C7912BD7EDB3005A9BD3 /* testBishop.cpp */,
+				C1F7C78B2BD7EDB3005A9BD3 /* testBishop.h */,
+				C1F7C79B2BD7EDB3005A9BD3 /* testBoard.cpp */,
+				C1F7C76E2BD7EDB2005A9BD3 /* testBoard.h */,
+				C1F7C77D2BD7EDB2005A9BD3 /* testExecute.cpp */,
+				C1F7C7862BD7EDB2005A9BD3 /* testExecute.h */,
+				C1F7C77F2BD7EDB2005A9BD3 /* testKing.cpp */,
+				C1F7C7792BD7EDB2005A9BD3 /* testKing.h */,
+				C1F7C7972BD7EDB3005A9BD3 /* testKnight.cpp */,
+				C1F7C79F2BD7EDB3005A9BD3 /* testKnight.h */,
+				C1F7C77E2BD7EDB2005A9BD3 /* testMove.cpp */,
+				C1F7C7702BD7EDB2005A9BD3 /* testMove.h */,
+				C1F7C7762BD7EDB2005A9BD3 /* testPawn.cpp */,
+				C1F7C7722BD7EDB2005A9BD3 /* testPawn.h */,
+				C1F7C79E2BD7EDB3005A9BD3 /* testPiece.cpp */,
+				C1F7C7992BD7EDB3005A9BD3 /* testPiece.h */,
+				C1F7C7832BD7EDB2005A9BD3 /* testPosition.cpp */,
+				C1F7C7772BD7EDB2005A9BD3 /* testPosition.h */,
+				C1F7C7812BD7EDB2005A9BD3 /* testQueen.cpp */,
+				C1F7C7922BD7EDB3005A9BD3 /* testQueen.h */,
+				C1F7C7822BD7EDB2005A9BD3 /* testRook.cpp */,
+				C1F7C7852BD7EDB2005A9BD3 /* testRook.h */,
+				C1F7C76B2BD7EDB2005A9BD3 /* testSpace.h */,
+				C1F7C76C2BD7EDB2005A9BD3 /* uiDraw.cpp */,
+				C1F7C79C2BD7EDB3005A9BD3 /* uiDraw.h */,
+				C1F7C78F2BD7EDB3005A9BD3 /* uiInteract.cpp */,
+				C1F7C77B2BD7EDB2005A9BD3 /* uiInteract.h */,
+				C1F7C79D2BD7EDB3005A9BD3 /* unitTest.h */,
+				C1F7C7622BD7ED67005A9BD3 /* Products */,
+				C1F7C7B92BD7EDC8005A9BD3 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		C1F7C7622BD7ED67005A9BD3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C1F7C7612BD7ED67005A9BD3 /* Lab06 */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C1F7C7B92BD7EDC8005A9BD3 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C1F7C7BA2BD7EDC8005A9BD3 /* GLUT.framework */,
+				C1F7C7BB2BD7EDC8005A9BD3 /* OpenGL.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C1F7C7602BD7ED67005A9BD3 /* Lab06 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C1F7C7682BD7ED67005A9BD3 /* Build configuration list for PBXNativeTarget "Lab06" */;
+			buildPhases = (
+				C1F7C75D2BD7ED67005A9BD3 /* Sources */,
+				C1F7C75E2BD7ED67005A9BD3 /* Frameworks */,
+				C1F7C75F2BD7ED67005A9BD3 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Lab06;
+			productName = Lab06;
+			productReference = C1F7C7612BD7ED67005A9BD3 /* Lab06 */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C1F7C7592BD7ED67005A9BD3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1530;
+				TargetAttributes = {
+					C1F7C7602BD7ED67005A9BD3 = {
+						CreatedOnToolsVersion = 15.3;
+					};
+				};
+			};
+			buildConfigurationList = C1F7C75C2BD7ED67005A9BD3 /* Build configuration list for PBXProject "Lab06" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C1F7C7582BD7ED67005A9BD3;
+			productRefGroup = C1F7C7622BD7ED67005A9BD3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C1F7C7602BD7ED67005A9BD3 /* Lab06 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C1F7C75D2BD7ED67005A9BD3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C1F7C7A52BD7EDB3005A9BD3 /* chess.cpp in Sources */,
+				C1F7C7A12BD7EDB3005A9BD3 /* position.cpp in Sources */,
+				C1F7C7A42BD7EDB3005A9BD3 /* pieceQueen.cpp in Sources */,
+				C1F7C7B52BD7EDB3005A9BD3 /* pieceBishop.cpp in Sources */,
+				C1F7C7B42BD7EDB3005A9BD3 /* pieceKing.cpp in Sources */,
+				C1F7C7A72BD7EDB3005A9BD3 /* testExecute.cpp in Sources */,
+				C1F7C7AD2BD7EDB3005A9BD3 /* move.cpp in Sources */,
+				C1F7C7B02BD7EDB3005A9BD3 /* board.cpp in Sources */,
+				C1F7C7AB2BD7EDB3005A9BD3 /* testRook.cpp in Sources */,
+				C1F7C7A92BD7EDB3005A9BD3 /* testKing.cpp in Sources */,
+				C1F7C7AA2BD7EDB3005A9BD3 /* testQueen.cpp in Sources */,
+				C1F7C7A32BD7EDB3005A9BD3 /* test.cpp in Sources */,
+				C1F7C7A02BD7EDB3005A9BD3 /* uiDraw.cpp in Sources */,
+				C1F7C7B82BD7EDB3005A9BD3 /* testPiece.cpp in Sources */,
+				C1F7C7B12BD7EDB3005A9BD3 /* uiInteract.cpp in Sources */,
+				C1F7C7B72BD7EDB3005A9BD3 /* testBoard.cpp in Sources */,
+				C1F7C7B32BD7EDB3005A9BD3 /* testBishop.cpp in Sources */,
+				C1F7C7AF2BD7EDB3005A9BD3 /* piecePawn.cpp in Sources */,
+				C1F7C7B22BD7EDB3005A9BD3 /* piece.cpp in Sources */,
+				C1F7C7A62BD7EDB3005A9BD3 /* testPawn.cpp in Sources */,
+				C1F7C7AC2BD7EDB3005A9BD3 /* testPosition.cpp in Sources */,
+				C1F7C7AE2BD7EDB3005A9BD3 /* pieceKnight.cpp in Sources */,
+				C1F7C7A22BD7EDB3005A9BD3 /* pieceRook.cpp in Sources */,
+				C1F7C7B62BD7EDB3005A9BD3 /* testKnight.cpp in Sources */,
+				C1F7C7A82BD7EDB3005A9BD3 /* testMove.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		C1F7C7662BD7ED67005A9BD3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		C1F7C7672BD7ED67005A9BD3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		C1F7C7692BD7ED67005A9BD3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		C1F7C76A2BD7ED67005A9BD3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C1F7C75C2BD7ED67005A9BD3 /* Build configuration list for PBXProject "Lab06" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C1F7C7662BD7ED67005A9BD3 /* Debug */,
+				C1F7C7672BD7ED67005A9BD3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C1F7C7682BD7ED67005A9BD3 /* Build configuration list for PBXNativeTarget "Lab06" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C1F7C7692BD7ED67005A9BD3 /* Debug */,
+				C1F7C76A2BD7ED67005A9BD3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C1F7C7592BD7ED67005A9BD3 /* Project object */;
+}
